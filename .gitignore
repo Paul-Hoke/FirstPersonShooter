@@ -1,0 +1,99 @@
+# Visual Studio 2022 user-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio 2022 cache/options directory
+.vs/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Unreal Engine cache files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Compiled source code
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# Precompiled Assets
+SourceArt/**/*.png
+SourceArt/**/*.tga
+
+# Binary files
+*.uasset
+*.umap
+
+# Configuration files (uncomment to track these)
+# Saved/Config/
+
+# Crash reports
+Saved/Crashes/
+Saved/Logs/
+
+# Cache files
+Saved/Cooked/
+Saved/StagedBuilds/
+
+# Don't ignore .uproject file
+!*.uproject
+
+# Plugin intermediate files
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Build files
+Build/
+
+# Whitelist PakBlacklist files
+!Build/**/*.txt
+
+# Mobile specific
+[Ii]OS/
+[Aa]ndroid/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Claude Code specific
+.claude/settings.local.json
+
+# Temporary files
+cusershokepappdatalocaltempclaude-*-cwd
+nul
+GEMINI.md
